@@ -1,0 +1,20 @@
+{
+  "train_metrics": {
+    "train_runtime": 16.1352,
+    "train_samples_per_second": 3.099,
+    "train_steps_per_second": 1.24,
+    "total_flos": 3201885904896.0,
+    "train_loss": 4.4527652025222775,
+    "epoch": 10.0
+  },
+  "eval_metrics": {
+    "eval_loss": 4.386529445648193,
+    "eval_accuracy": 0.005305039787798408,
+    "eval_runtime": 0.1951,
+    "eval_samples_per_second": 10.25,
+    "eval_steps_per_second": 5.125,
+    "epoch": 10.0
+  },
+  "model_name": "distilgpt2",
+  "samples": 7
+}
